@@ -106,11 +106,11 @@ Logs when running with Claude Desktop can be found at:
 - **Windows**: `%APPDATA%\Claude\logs\mcp-server-elevenlabs.log`
 - **macOS**: `~/Library/Logs/Claude/mcp-server-elevenlabs.log`
 
-### Timeouts when using certain tools
+### Timeouts with specific tools
 
-Certain ElevenLabs API operations, like voice design and audio isolation, can take a long time to resolve. When using the MCP inspector in dev mode, you might get timeout errors despite the tool completing its intended task.
+Some ElevenLabs API operations—such as voice design or audio isolation—may take a while to finish. When running them through the MCP inspector in developer mode, you might encounter timeout errors even though the task is actually completed.
 
-This shouldn't occur when using a client like Claude.
+This issue shouldn’t happen when using a client like Claude.
 
 ### MCP ElevenLabs: spawn uvx ENOENT
 
